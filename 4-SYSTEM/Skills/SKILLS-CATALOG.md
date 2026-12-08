@@ -490,6 +490,12 @@ These skills are specific to the Bodhisattvacaryāvatāra vault and are not part
 **Outputs:** `Plans/the-bodhisattva-challenge/en/Days/Chapter-*/<N>-ch<C>-v<s>-<e>-eng.md` and `hi/Days/Chapter-*/<N>-ch<C>-v<s>-<e>-hi.md`, in the plan's established four-block shape (Today's Verse + three numbered sections), with a translation note and `pending_terms:` for vocabulary awaiting approval. Always `status: draft`. Will not overwrite an existing day file without explicit human confirmation; archives rather than destroys.
 → [`dalai-lama-plan-translation/SKILL.md`](dalai-lama-plan-translation/SKILL.md)
 
+### `canva-challenge-story-pages` **[exists]**
+**Purpose:** Add daily Bodhisattva-Challenge story pages to the Canva Instagram Story design from the Dalai Lama track day files and the day<N>.png pictures, or re-centre pictures on existing pages.
+**Inputs:** Page range, the Canva design, `day<N>.png` pictures in the Canva folder, and the matching `Plans/Dalai Lama/Chapter-*/Day-<N>-*.md` files.
+**Outputs:** New or corrected pages in the Canva design; no vault files are changed. Bundles `scripts/canva-measure.js` for the centring measurement.
+→ [`canva-challenge-story-pages/SKILL.md`](canva-challenge-story-pages/SKILL.md)
+
 ---
 
 ## Retired 2026-08-10 — English / Hindi day generation
